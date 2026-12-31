@@ -1,0 +1,29 @@
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  transition: transform 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.title {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.author {
+  margin: 0 0 8px;
+  color: var(--muted);
+}
+
+.genre {
+  display: inline-block;
+  background: var(--chip-bg);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.8rem;
+}
